@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10E</title>
+
+
+    <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='eme.jpg') }}">
+
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+
+        body {
+            background: white;
+            color: #333;
+        }
+
+
+        header {
+            padding: 15px 30px;
+        }
+
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+
+        nav h1 {
+            font-family: 'Playfair Display', serif;
+            color: #8b5e66;
+        }
+
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+
+        nav a {
+            font-family: 'Playfair Display', serif;
+            color: #8b5e66;
+            text-decoration: none;
+        }
+
+
+        .hero {
+            text-align: center;
+            background: linear-gradient(135deg, #ffe6eb, #fff5f7);
+            padding: 50px 20px;
+        }
+
+
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            font-family: 'Playfair Display', serif;
+            color: #8b5e66;
+        }
+
+
+        .hero p {
+            font-family: 'Playfair Display', serif;
+            color: #8b5e66;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 30px;
+        }
+
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+
+        .card-content {
+            padding: 15px;
+        }
+
+
+        .card-content h3 {
+            margin-bottom: 8px;
+            font-family: 'Playfair Display', serif;
+            color: #8b5e66;
+        }
+
+
+        .card-content p {
+            color: #555;
+        }
+
+
+        footer {
+            font-family: 'Playfair Display', serif;
+            color: #8b5e66;
+            background: #ffffff;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+
+<body>
+
+
+    <header>
+        <nav>
+            <h1>10 EMERALD</h1>
+
+
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/tracker">Tracker</a></li>
+                <li><a href="/class">Class</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+
+
+        <section class="hero">
+            <h2>RECOLLECTIONS OF 10E</h2>
+            <p>After 4 years of being emerald...</p>
+        </section>
+
+
+        <section class="gallery">
+
+
+            <div class="card">
+                <img src="{{ url_for('static', filename='last.jpeg') }}"  width="300">
+                <div class="card-content">
+                    <h3>LAST DAY</h3>
+                </div>
+            </div>
+
+
+            <div class="card">
+                <img src="{{ url_for('static', filename='JCO.JPG') }}">
+                <div class="card-content">
+                    <h3>JCO</h3>
+                </div>
+            </div>
+
+
+            <div class="card">
+                <img src="{{ url_for('static', filename='CAT.jpeg') }}">
+                <div class="card-content">
+                    <h3>CAT GRADUATION</h3>
+                </div>
+            </div>
+
+
+            <div class="card">
+                <img src="{{ url_for('static', filename='intram.jpeg') }}">
+                <div class="card-content">
+                    <h3>INTRAMS</h3>
+                </div>
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+    <footer>
+        <p>© 2025-2026 10E | All rights reserved.</p>
+    </footer>
+
+
+</body>
+</html>
+
